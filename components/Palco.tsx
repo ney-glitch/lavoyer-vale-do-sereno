@@ -148,8 +148,8 @@ export function Palco() {
             </ul>
             <div className="painel-acoes">
               <Agendar local="painel-unidade" />
-              <a href="#galeria" className="link-claro">
-                {textos.galeriaTitulo}
+              <a href={unidadePainel.kids.url} target="_blank" rel="noopener" className="link-claro">
+                {unidadePainel.kids.rotulo}
               </a>
             </div>
           </div>
@@ -202,9 +202,9 @@ export function Palco() {
               </a>
               <Agendar local="painel-chegar" className="botao botao-laranja" />
             </div>
-            <a href="#local" className="link-claro link-mapa">
-              {textos.localTitulo}
-            </a>
+            <div className="mapa-painel">
+              <iframe src={unidade.mapaEmbed} title={textos.mapaTitulo} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            </div>
           </div>
         )}
       </div>

@@ -2,35 +2,18 @@ import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/site.config";
 import { Logo } from "@/components/Logo";
-import { Palco, ListaHorarios } from "@/components/Palco";
+import { Palco } from "@/components/Palco";
 import { BotaoWhatsApp } from "@/components/BotaoWhatsApp";
 import { BarraMobile } from "@/components/BarraMobile";
-import { IconeWhatsApp } from "@/components/Icones";
 
 export default function Home() {
-  const { hero, galeria, metodologia, graduacao, kids, perguntas, textos, unidade, mensagem } = site;
+  const { hero, metodologia, graduacao, perguntas, textos, unidade, mensagem } = site;
   const enderecoCompleto = `${unidade.endereco}, ${unidade.bairro}, ${unidade.cidade} (${unidade.uf})`;
 
   return (
     <>
       <main>
         <Palco />
-
-        <section id="galeria" className="secao galeria">
-          <div className="secao-dentro">
-            <div className="galeria-intro">
-              <h2>{textos.galeriaTitulo}</h2>
-              <p>{textos.galeriaTexto}</p>
-            </div>
-            <ul className="galeria-grade">
-              {galeria.map((f, i) => (
-                <li key={f.src} className="galeria-item" style={{ "--i": i } as React.CSSProperties}>
-                  <Image src={f.src} alt={f.alt} fill sizes="(max-width: 860px) 50vw, 25vw" />
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
 
         <section id="graduacao" className="secao graduacao">
           <div className="secao-dentro">
@@ -63,44 +46,6 @@ export default function Home() {
               ))}
             </div>
             <p className="frase-texto">{graduacao.frase}</p>
-          </div>
-        </section>
-
-        <section id="local" className="secao local">
-          <div className="secao-dentro local-grade">
-            <div className="local-info">
-              <h2>{textos.localTitulo}</h2>
-              <p className="local-endereco">{enderecoCompleto}</p>
-              <h3>{textos.horariosTitulo}</h3>
-              <ListaHorarios />
-              <div className="local-acoes">
-                <BotaoWhatsApp local="local" unidade={unidade.slug} numero={unidade.whatsapp} mensagem={mensagem} className="botao botao-laranja">
-                  <IconeWhatsApp />
-                  {textos.agendar}
-                </BotaoWhatsApp>
-                <a href={unidade.mapa} target="_blank" rel="noopener" className="link-escuro">
-                  {textos.abrirMapa}
-                </a>
-              </div>
-            </div>
-            <div className="local-mapa">
-              <iframe src={unidade.mapaEmbed} title={`Mapa: ${enderecoCompleto}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-            </div>
-          </div>
-        </section>
-
-        <section id="kids" className="secao kids-bloco">
-          <div className="secao-dentro kids-grade">
-            <div className="kids-foto">
-              <Image src={kids.foto.src} alt={kids.foto.alt} fill sizes="(max-width: 860px) 100vw, 50vw" />
-            </div>
-            <div>
-              <h2>{kids.titulo}</h2>
-              <p>{kids.texto}</p>
-              <a href={kids.url} target="_blank" rel="noopener" className="botao botao-escuro">
-                {kids.cta}
-              </a>
-            </div>
           </div>
         </section>
 

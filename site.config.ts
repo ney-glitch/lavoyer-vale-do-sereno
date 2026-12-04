@@ -14,9 +14,9 @@ export const site = {
   rede: { rotulo: "Conheça as outras unidades", url: "https://www.lavoyer.com.br" },
 
   seo: {
-    titulo: "Lavoyer Calistenia Vale do Sereno | Nova Lima (MG)",
+    titulo: "Lavoyer Calistenia Vale do Sereno | O maior CT de calistenia da América Latina",
     descricao:
-      "CT de calistenia no Vale do Sereno, em Nova Lima: aula sempre guiada, evolução em sete níveis e espaço próprio para o Kids. Rua das Acácias, 297. Agende sua aula experimental pelo WhatsApp.",
+      "O maior CT de calistenia da América Latina fica no Vale do Sereno, em Nova Lima: aula sempre guiada, evolução em sete níveis e espaço próprio para o Kids. Rua das Acácias, 297. Agende sua semana experimental pelo WhatsApp.",
     imagem: "/og-vale-do-sereno.jpg",
   },
 
@@ -28,18 +28,16 @@ export const site = {
     bairro: "Vale do Sereno",
     cidade: "Nova Lima",
     uf: "MG",
-    // Horários a confirmar: a bio do Instagram diz seg a sex 6h às 20h e sáb 7h às 11h
+    // Horários conforme a bio do Instagram da unidade (decisão do Ney em 04/12)
     horarios: [
-      { dias: "Segunda, quarta e sexta", horas: "6h às 21h" },
-      { dias: "Terça e quinta", horas: "6h às 20h" },
-      { dias: "Sábado", horas: "7h às 12h" },
+      { dias: "Segunda a sexta", horas: "6h às 20h" },
+      { dias: "Sábado", horas: "7h às 11h" },
     ],
     abertura: [
-      { dias: ["Monday", "Wednesday", "Friday"], abre: "06:00", fecha: "21:00" },
-      { dias: ["Tuesday", "Thursday"], abre: "06:00", fecha: "20:00" },
-      { dias: ["Saturday"], abre: "07:00", fecha: "12:00" },
+      { dias: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], abre: "06:00", fecha: "20:00" },
+      { dias: ["Saturday"], abre: "07:00", fecha: "11:00" },
     ],
-    horariosResumo: "Seg a sex a partir das 6h, sáb das 7h às 12h",
+    horariosResumo: "Seg a sex das 6h às 20h, sáb das 7h às 11h",
     whatsapp: "5531995174423",
     whatsappExibicao: "(31) 99517-4423",
     mapa: "https://share.google/0F4jQ8IqXjxMYSBK6",
@@ -48,25 +46,22 @@ export const site = {
 
   textos: {
     navRotulo: "Seções da página",
-    agendar: "Agendar aula experimental",
+    agendar: "Agendar semana experimental",
     whatsapp: "Chamar no WhatsApp",
     abrirMapa: "Abrir no mapa",
     voltar: "Voltar ao início",
     verGraduacao: "Ver como funciona a graduação",
-    galeriaTitulo: "Por dentro da unidade",
-    galeriaTexto: "Barras, paralelas, argolas e a turma do Vale do Sereno.",
-    localTitulo: "Onde fica",
-    horariosTitulo: "Funcionamento",
+    mapaTitulo: "Mapa da unidade",
     duvidasTitulo: "Dúvidas frequentes",
     rodapeNota: "Unidade Vale do Sereno da Lavoyer Calistenia, em Nova Lima (MG).",
     privacidade: "Política de privacidade",
   },
 
   hero: {
-    titulo: "Calistenia no Vale do Sereno.",
+    titulo: "O maior CT de calistenia da América Latina.",
     texto:
-      "A unidade Nova Lima da Lavoyer: CT completo de calistenia, aula sempre guiada e evolução em sete níveis. Fica na Rua das Acácias, 297, e a aula experimental você agenda pelo WhatsApp.",
-    cta: "Agendar aula experimental",
+      "Fica no Vale do Sereno, em Nova Lima: estrutura completa de calistenia, aula sempre guiada e evolução em sete níveis. A semana experimental você agenda pelo WhatsApp.",
+    cta: "Agendar semana experimental",
   },
 
   paineis: {
@@ -89,8 +84,8 @@ export const site = {
     titulo: "Um CT feito para calistenia",
     texto:
       "No Vale do Sereno, a Lavoyer tem barras, paralelas e argolas para todos os níveis, os quadros dos sete níveis na parede e um espaço só para o Kids. É a metodologia da rede, com a turma e os professores da unidade.",
-    // "Horário exclusivo 60+" vem de post da unidade em março de 2026: confirmar se segue valendo
-    pontos: ["Barras, paralelas e argolas", "Quadros dos níveis na parede", "Espaço próprio para o Kids", "Horário exclusivo 60+"],
+    pontos: ["Barras, paralelas e argolas", "Quadros dos níveis na parede", "Espaço próprio para o Kids", "Aula sempre com professor"],
+    kids: { rotulo: "Conheça o Lavoyer Kids", url: "https://kids.lavoyer.com.br" },
   },
 
   aula: {
@@ -104,48 +99,33 @@ export const site = {
   },
 
   experimental: {
-    titulo: "Aula experimental em três passos",
+    titulo: "Semana experimental em três passos",
     passos: [
-      "Chame a unidade no WhatsApp e marque o melhor horário.",
+      "Chame a unidade no WhatsApp e marque os melhores horários.",
       "Venha com roupa confortável e uma garrafa de água.",
-      "Faça a aula com um professor do começo ao fim e saia sabendo o seu nível.",
+      "Treine com um professor do começo ao fim e saia sabendo o seu nível.",
     ],
   },
 
   horariosPainel: {
     titulo: "Horários de funcionamento",
-    nota: "Os horários das turmas, inclusive do Kids e do 60+, você confirma no WhatsApp da unidade.",
+    nota: "Os horários das turmas, inclusive do Kids, você confirma no WhatsApp da unidade.",
   },
 
   chegarPainel: {
     titulo: "Como chegar",
-    texto: "A unidade fica no térreo, nas lojas 100 e 101 da Rua das Acácias, no Vale do Sereno.",
+    texto: "Fica nas lojas 100 e 101 da Rua das Acácias, no Vale do Sereno. Em abrir no mapa você já traça a rota.",
   },
-
-  galeria: [
-    { src: "/fotos/galeria-01.jpg", alt: "Aluno em parada de mão em frente ao logo da Lavoyer" },
-    { src: "/fotos/galeria-02.jpg", alt: "Aluna treinando com elástico nas paralelas" },
-    { src: "/fotos/galeria-03.jpg", alt: "Professor orientando alunas nas paralelas baixas" },
-    { src: "/fotos/galeria-04.jpg", alt: "Aluna vista através da argola, apoiada nas paralelas" },
-    { src: "/fotos/galeria-05.jpg", alt: "Turma em prancha durante a aula" },
-    { src: "/fotos/galeria-06.jpg", alt: "Professor acompanhando a turma em frente ao letreiro" },
-    { src: "/fotos/galeria-07.jpg", alt: "Mãos com magnésio na barra laranja" },
-    { src: "/fotos/galeria-08.jpg", alt: "Aluno na barra com a janela da unidade ao fundo" },
-    { src: "/fotos/galeria-09.jpg", alt: "Alunas treinando nas argolas" },
-    { src: "/fotos/galeria-10.jpg", alt: "Mãos com magnésio sobre o pote" },
-    { src: "/fotos/galeria-11.jpg", alt: "Silhueta de aluna em parada de mão" },
-    { src: "/fotos/galeria-12.jpg", alt: "Aluna em apoio de uma mão no chão" },
-  ],
 
   metodologia: {
     niveis: [
-      { nome: "Fundamentos", texto: "Consciência corporal, mobilidade e os primeiros movimentos com o peso do corpo." },
-      { nome: "Base", texto: "Três apoios, L-sit, flexões, paralelas e as primeiras barras." },
+      { nome: "Fundamentos", texto: "Remada australiana, flexão, agachamento, espaldar e sustentação na barra." },
+      { nome: "Base", texto: "Três apoios, vela na argola, frog, L-sit, flexões, paralelas e as primeiras barras." },
       { nome: "Intermediário", texto: "Barra fixa, paralelas e o corpo começando a responder." },
-      { nome: "Avançado I", texto: "L-sit nas paralelas e controle do corpo em outro patamar." },
-      { nome: "Avançado II", texto: "Muscle-up, argolas e força explosiva com técnica refinada." },
-      { nome: "Elite I", texto: "Front lever e os elementos estáticos mais exigentes." },
-      { nome: "Elite II", texto: "Handstand e os movimentos mais técnicos da calistenia." },
+      { nome: "Avançado I", texto: "Front lever, muscle-up na argola, straddle planche, parada de mão e HSPU." },
+      { nome: "Avançado II", texto: "Muscle-up estrito, front lever, full back lever, frog planche e L-sit de 1 minuto." },
+      { nome: "Elite I", texto: "One arm pull up, muscle-up com carga, bandeira humana e full planche." },
+      { nome: "Elite II", texto: "Front lever pull up, full planche, victorian, impossible dip e handstand em um braço." },
     ],
   },
 
@@ -162,30 +142,24 @@ export const site = {
       { src: "/fotos/quadro-nivel-02.jpg", alt: "Aluna sorrindo em frente ao quadro do Nível 02" },
       { src: "/fotos/aluna-paralelas.jpg", alt: "Aluna sorrindo apoiada nas paralelas" },
       { src: "/fotos/galeria-11.jpg", alt: "Silhueta de aluna em parada de mão" },
+      { src: "/fotos/galeria-06.jpg", alt: "Professor acompanhando a turma em frente ao letreiro" },
+      { src: "/fotos/galeria-09.jpg", alt: "Alunas treinando nas argolas" },
+      { src: "/fotos/galeria-01.jpg", alt: "Aluno em parada de mão em frente ao logo da Lavoyer" },
     ],
-    frase: "Do primeiro apoio ao handstand, sempre com alguém do seu lado.",
+    frase: "A jornada faz o destino valer a pena.",
   },
 
-  kids: {
-    titulo: "O Kids também é no Vale do Sereno",
-    texto: "Calistenia para crianças de 6 a 12 anos, num espaço próprio da unidade, com professores preparados para ensinar com progressão e segurança.",
-    cta: "Conheça o Lavoyer Kids",
-    url: "https://kids.lavoyer.com.br",
-    foto: { src: "/fotos/espaco-kids.jpg", alt: "Espaço do Lavoyer Kids na unidade, com os quadros de níveis na parede" },
-  },
-
-  mensagem: "Olá! Vim pelo site da Lavoyer Vale do Sereno e quero agendar uma aula experimental.",
+  mensagem: "Olá! Vim pelo site da Lavoyer Vale do Sereno e quero agendar a semana experimental.",
 
   perguntas: [
     {
       p: "Nunca treinei calistenia. Consigo acompanhar?",
-      r: "Consegue. Na aula experimental o professor identifica seu ponto de partida, e todo aluno começa pelo nível que corresponde ao corpo dele hoje.",
+      r: "Consegue. Na semana experimental o professor identifica seu ponto de partida, e todo aluno começa pelo nível que corresponde ao corpo dele hoje.",
     },
-    { p: "Como agendo a aula experimental?", r: "Toque em agendar: a conversa abre direto no WhatsApp da unidade, com a mensagem pronta." },
-    { p: "Quais são os horários?", r: "Os horários de funcionamento estão aqui na página. Os horários de cada turma você confirma no WhatsApp." },
-    { p: "Tem aula para crianças?", r: "Tem. O Lavoyer Kids atende crianças de 6 a 12 anos, num espaço próprio da unidade." },
-    { p: "Tem turma para quem tem mais de 60 anos?", r: "Tem horário exclusivo para o 60+, com acompanhamento próximo. Confirme os dias no WhatsApp." },
-    { p: "O que levar na primeira aula?", r: "Roupa confortável e uma garrafa de água. O resto fica por conta da equipe." },
+    { p: "Como agendo a semana experimental?", r: "Toque em agendar: a conversa abre direto no WhatsApp da unidade, com a mensagem pronta." },
+    { p: "Quais são os horários?", r: "A unidade abre de segunda a sexta, das 6h às 20h, e aos sábados, das 7h às 11h. Os horários de cada turma você confirma no WhatsApp." },
+    { p: "Tem aula para crianças?", r: "Tem. O Lavoyer Kids atende crianças de 6 a 12 anos, num espaço próprio da unidade, com seis níveis adaptados para a idade." },
+    { p: "O que levar na semana experimental?", r: "Roupa confortável e uma garrafa de água. O resto fica por conta da equipe." },
   ],
 
   rastreamento: {

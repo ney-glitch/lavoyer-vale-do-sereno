@@ -492,6 +492,7 @@ button.botao {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
+  margin-top: 96px;
 }
 .frase-foto {
   position: relative;
@@ -500,7 +501,7 @@ button.botao {
 .frase-foto img {
   object-fit: cover;
 }
-.frase-foto:nth-child(2) {
+.frase-foto:nth-child(3n + 2) {
   transform: translateY(-40px);
 }
 .frase-texto {
@@ -698,9 +699,19 @@ button.botao {
   max-width: 22ch;
   margin-bottom: 14px;
 }
-.link-mapa {
-  display: inline-block;
-  margin-top: 24px;
+.mapa-painel {
+  margin-top: 28px;
+  height: 220px;
+  max-width: 520px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--grafite);
+}
+.mapa-painel iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(0.5) invert(0.9) hue-rotate(180deg);
 }
 
 .galeria {
@@ -933,7 +944,7 @@ button.botao {
     gap: 20px;
     margin: 40px 0;
   }
-  .frase-foto:nth-child(2) {
+  .frase-foto:nth-child(3n + 2) {
     transform: translateY(-16px);
   }
   .barra-mobile-wrap {
