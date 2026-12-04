@@ -119,13 +119,14 @@ export const site = {
 
   metodologia: {
     niveis: [
-      { nome: "Fundamentos", texto: "Remada australiana, flexão, agachamento, espaldar e sustentação na barra." },
-      { nome: "Base", texto: "Três apoios, vela na argola, frog, L-sit, flexões, paralelas e as primeiras barras." },
-      { nome: "Intermediário", texto: "Barra fixa, paralelas e o corpo começando a responder." },
-      { nome: "Avançado I", texto: "Front lever, muscle-up na argola, straddle planche, parada de mão e HSPU." },
-      { nome: "Avançado II", texto: "Muscle-up estrito, front lever, full back lever, frog planche e L-sit de 1 minuto." },
-      { nome: "Elite I", texto: "One arm pull up, muscle-up com carga, bandeira humana e full planche." },
-      { nome: "Elite II", texto: "Front lever pull up, full planche, victorian, impossible dip e handstand em um braço." },
+      // Conforme as placas da unidade (fotos de 04/12)
+      { nome: "Nível 1", texto: "Remada australiana, flexão, agachamento, espaldar e sustentação na barra." },
+      { nome: "Nível 2", texto: "Três apoios, vela na argola, frog, L-sit, flexões, paralelas e as primeiras barras." },
+      { nome: "Nível 3", texto: "Russian dip, muscle-up na barra e na argola, L-sit, back lever e parada de mão." },
+      { nome: "Nível 4", texto: "Front lever, muscle-up na argola, straddle planche, parada de mão e HSPU." },
+      { nome: "Nível 5", texto: "Muscle-up estrito, front lever, full back lever, frog planche e L-sit de 1 minuto." },
+      { nome: "Nível 6", texto: "One arm pull up, muscle-up com carga, bandeira humana e full planche." },
+      { nome: "Nível 7", texto: "Front lever pull up, full planche, victorian, impossible dip e handstand em um braço." },
     ],
   },
 
