@@ -96,6 +96,7 @@ export function Palco() {
             priority={p === "inicio"}
             sizes="(max-width: 860px) 100vw, 44vw"
             className={painel === p ? "ativa" : undefined}
+            style={"posicao" in paineis.fotos[p] ? { objectPosition: (paineis.fotos[p] as { posicao: string }).posicao } : undefined}
           />
         ))}
       </div>

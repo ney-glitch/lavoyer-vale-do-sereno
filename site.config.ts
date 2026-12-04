@@ -72,12 +72,12 @@ export const site = {
       { id: "chegar", rotulo: "Como chegar" },
     ] satisfies { id: Painel; rotulo: string }[],
     fotos: {
-      inicio: { src: "/fotos/barra-fixa.jpg", alt: "Aluna na barra fixa laranja do CT" },
+      inicio: { src: "/fotos/turma-logo.jpg", alt: "Professor conduzindo a turma em frente ao logo da Lavoyer no Vale do Sereno", posicao: "50% 22%" },
       unidade: { src: "/fotos/espaco-ct.jpg", alt: "Área de treino do Vale do Sereno com barras e o logo da Lavoyer" },
       aula: { src: "/fotos/aula-paralelas.jpg", alt: "Professor acompanhando alunas nas paralelas" },
       horarios: { src: "/fotos/entrada.jpg", alt: "Entrada da unidade com luz natural e equipamentos" },
       chegar: { src: "/fotos/fachada.jpg", alt: "Letreiro Lavoyer Calistenia na fachada da unidade" },
-    } satisfies Record<Painel, { src: string; alt: string }>,
+    } satisfies Record<Painel, { src: string; alt: string; posicao?: string }>,
   },
 
   unidadePainel: {
@@ -143,7 +143,7 @@ export const site = {
       { src: "/fotos/quadro-nivel-02.jpg", alt: "Aluna sorrindo em frente ao quadro do Nível 02" },
       { src: "/fotos/aluna-paralelas.jpg", alt: "Aluna sorrindo apoiada nas paralelas" },
       { src: "/fotos/galeria-11.jpg", alt: "Silhueta de aluna em parada de mão" },
-      { src: "/fotos/galeria-06.jpg", alt: "Professor acompanhando a turma em frente ao letreiro" },
+      { src: "/fotos/turma-prancha.jpg", alt: "Turma em prancha durante a aula" },
       { src: "/fotos/galeria-09.jpg", alt: "Alunas treinando nas argolas" },
       { src: "/fotos/galeria-01.jpg", alt: "Aluno em parada de mão em frente ao logo da Lavoyer" },
     ],
