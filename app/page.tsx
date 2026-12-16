@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/site.config";
+import { sizesCobrindo, CAIXAS } from "@/lib/sizes";
 import { Logo } from "@/components/Logo";
 import { Intro } from "@/components/Intro";
 import { AbrirUnidade, ControlePainel, Voltar } from "@/components/PainelCapa";
@@ -152,7 +153,7 @@ export default function Home() {
                 </a>
               </div>
               <div className="conheca-foto" data-revela>
-                <Image src={unidadePainel.foto.src} alt={unidadePainel.foto.alt} fill sizes="(max-width: 860px) 100vw, 480px" />
+                <Image src={unidadePainel.foto.src} alt={unidadePainel.foto.alt} fill sizes={sizesCobrindo(unidadePainel.foto.src, CAIXAS.conheca)} />
               </div>
             </div>
 
@@ -171,7 +172,7 @@ export default function Home() {
 
             <div className="aula">
               <div className="aula-foto" data-revela>
-                <Image src={aula.foto.src} alt={aula.foto.alt} fill sizes="(max-width: 860px) 100vw, 520px" />
+                <Image src={aula.foto.src} alt={aula.foto.alt} fill sizes={sizesCobrindo(aula.foto.src, CAIXAS.aula)} />
               </div>
               <div>
                 <h2 data-revela>{aula.titulo}</h2>
@@ -211,7 +212,7 @@ export default function Home() {
             <div className="frase-fotos frase-fotos-seis">
               {graduacao.fotos.map((f) => (
                 <div key={f.src} className="frase-foto" data-revela>
-                  <Image src={f.src} alt={f.alt} fill sizes="(max-width: 860px) 33vw, 380px" />
+                  <Image src={f.src} alt={f.alt} fill sizes={sizesCobrindo(f.src, CAIXAS.frase)} />
                 </div>
               ))}
             </div>
