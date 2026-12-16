@@ -2,8 +2,6 @@
 // Tudo que muda de um cliente para outro mora aqui. Componentes não têm texto fixo de cliente.
 // Valores públicos apenas: segredos (token CAPI etc.) ficam só nas variáveis da Vercel.
 
-export type Painel = "inicio" | "unidade" | "aula" | "horarios" | "chegar";
-
 export const site = {
   slug: "lavoyer-vale-do-sereno", // igual ao slug na tabela public.sites do Supabase
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://valedosereno.lavoyer.com.br",
@@ -50,6 +48,8 @@ export const site = {
     whatsapp: "Chamar no WhatsApp",
     abrirMapa: "Abrir no mapa",
     voltar: "Voltar ao início",
+    nav: { unidade: "Horários e endereço", metodologia: "Metodologia", graduacao: "Graduação", duvidas: "Dúvidas" },
+    instagramUnidade: (h: string) => `@${h}`,
     verGraduacao: "Ver como funciona a graduação",
     mapaTitulo: "Mapa da unidade",
     duvidasTitulo: "Dúvidas frequentes",
@@ -57,27 +57,24 @@ export const site = {
     privacidade: "Política de privacidade",
   },
 
+  // Capa no modelo da rede (07/12 e 16/12): headline sobre a foto e três cartões.
+  // "Agendar" vai direto ao WhatsApp (a página é de uma unidade só); "Horários e como chegar" abre na própria capa.
   hero: {
     titulo: "O maior CT de calistenia da América Latina.",
-    texto:
-      "Fica no Vale do Sereno, em Nova Lima: estrutura completa de calistenia, aula sempre guiada e evolução em sete níveis. A semana experimental você agenda pelo WhatsApp.",
     cta: "Agendar semana experimental",
+    foto: { src: "/fotos/turma-logo.jpg", alt: "Professor conduzindo a turma em frente ao logo da Lavoyer no Vale do Sereno", posicao: "50% 22%" },
+    cartoes: [
+      { acao: "agendar", etiqueta: "Direto no WhatsApp da unidade", titulo: "Agendar semana experimental" },
+      { acao: "unidade", etiqueta: "Rua das Acácias, 297", titulo: "Horários e como chegar" },
+      { acao: "link", etiqueta: "Metodologia em sete níveis", titulo: "Conheça a Lavoyer", href: "#conheca" },
+    ],
   },
 
-  paineis: {
-    menu: [
-      { id: "unidade", rotulo: "A unidade" },
-      { id: "aula", rotulo: "Como é a aula" },
-      { id: "horarios", rotulo: "Horários" },
-      { id: "chegar", rotulo: "Como chegar" },
-    ] satisfies { id: Painel; rotulo: string }[],
-    fotos: {
-      inicio: { src: "/fotos/turma-logo.jpg", alt: "Professor conduzindo a turma em frente ao logo da Lavoyer no Vale do Sereno", posicao: "50% 22%" },
-      unidade: { src: "/fotos/espaco-ct.jpg", alt: "Área de treino do Vale do Sereno com barras e o logo da Lavoyer" },
-      aula: { src: "/fotos/aula-paralelas.jpg", alt: "Professor acompanhando alunas nas paralelas" },
-      horarios: { src: "/fotos/entrada.jpg", alt: "Entrada da unidade com luz natural e equipamentos" },
-      chegar: { src: "/fotos/fachada.jpg", alt: "Letreiro Lavoyer Calistenia na fachada da unidade" },
-    } satisfies Record<Painel, { src: string; alt: string; posicao?: string }>,
+  // Painel que abre na capa (#unidade)
+  unidadeCapa: {
+    titulo: "Horários e como chegar",
+    nota: "Os horários das turmas, inclusive do Kids, você confirma no WhatsApp da unidade.",
+    instagram: "lavoyervaledosereno",
   },
 
   unidadePainel: {
@@ -86,6 +83,7 @@ export const site = {
       "No Vale do Sereno, a Lavoyer tem barras, paralelas e argolas para todos os níveis, os quadros dos sete níveis na parede e um espaço só para o Kids. É a metodologia da rede, com a turma e os professores da unidade.",
     pontos: ["Barras, paralelas e argolas", "Quadros dos níveis na parede", "Espaço próprio para o Kids", "Aula sempre com professor"],
     kids: { rotulo: "Conheça o Lavoyer Kids", url: "https://kids.lavoyer.com.br" },
+    foto: { src: "/fotos/espaco-ct.jpg", alt: "Área de treino do Vale do Sereno com barras e o logo da Lavoyer" },
   },
 
   aula: {
@@ -96,6 +94,7 @@ export const site = {
       { titulo: "Do zero ao avançado", texto: "Quem nunca treinou começa no nível 1, com o mesmo cuidado de quem já faz muscle-up." },
       { titulo: "Uma turma que nota você", texto: "A turma comemora cada graduação e sente falta quando você não aparece." },
     ],
+    foto: { src: "/fotos/aula-paralelas.jpg", alt: "Professor acompanhando alunas nas paralelas" },
   },
 
   experimental: {
@@ -107,17 +106,8 @@ export const site = {
     ],
   },
 
-  horariosPainel: {
-    titulo: "Horários de funcionamento",
-    nota: "Os horários das turmas, inclusive do Kids, você confirma no WhatsApp da unidade.",
-  },
-
-  chegarPainel: {
-    titulo: "Como chegar",
-    texto: "Fica nas lojas 100 e 101 da Rua das Acácias, no Vale do Sereno. Em abrir no mapa você já traça a rota.",
-  },
-
   metodologia: {
+    titulo: "Sete níveis, uma graduação de cada vez",
     niveis: [
       // Conforme as placas da unidade (fotos de 04/12)
       { nome: "Nível 1", texto: "Remada australiana, flexão, agachamento, espaldar e sustentação na barra." },
