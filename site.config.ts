@@ -62,7 +62,8 @@ export const site = {
   hero: {
     titulo: "O maior CT de calistenia da América Latina.",
     cta: "Agendar semana experimental",
-    foto: { src: "/fotos/turma-logo.jpg", alt: "Professor conduzindo a turma em frente ao logo da Lavoyer no Vale do Sereno", posicao: "50% 22%" },
+    // Foto trocada em 16/12 (escolha do Claude a pedido do Ney): aluna na barra laranja, com as argolas ao fundo
+    foto: { src: "/fotos/barra-fixa.jpg", alt: "Aluna fazendo barra na barra laranja da unidade, com as argolas ao fundo", posicao: "50% 35%" },
     cartoes: [
       { acao: "agendar", etiqueta: "Direto no WhatsApp da unidade", titulo: "Agendar semana experimental" },
       { acao: "unidade", etiqueta: "Rua das Acácias, 297", titulo: "Horários e como chegar" },
